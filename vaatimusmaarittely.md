@@ -4,8 +4,8 @@
 ## Sisällysluettelo
 
 * [Asiakastarina]()
-* [Sidosryhmät ja profiilikuvaukset](https://github.com/K5696/ttos0100_k5696_repo/wiki/vaatimusmaarittely#sidosryhm%C3%A4kuva-stakeholder-map)
-* [Sidosryhmäkuva]()
+* [Sidosryhmät ja profiilikuvaukset]()
+* [Sidosryhmäkuva](https://github.com/K5696/ttos0100_k5696_repo/wiki/vaatimusmaarittely#sidosryhm%C3%A4kuva-stakeholder-map)
 * [Asiakaspolku]()
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()

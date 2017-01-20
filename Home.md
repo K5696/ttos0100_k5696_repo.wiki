@@ -9,4 +9,4 @@ Tämä on harjoitustyön etusivu
 
 * Github: K5696, Slack: vsaarinen
 * Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn]()
+* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)

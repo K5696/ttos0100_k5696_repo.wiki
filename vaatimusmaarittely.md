@@ -68,7 +68,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 Sidosryhmä | Muuta
 --- | ---
-asiakasprofiili1 | xxx 
+[asiakasprofiili1] | xxx 
 
 ## Sidosryhmäkuva (Stakeholder map)
 
